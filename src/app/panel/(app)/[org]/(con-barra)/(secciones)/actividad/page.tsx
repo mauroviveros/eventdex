@@ -47,9 +47,9 @@ function byDay(items: Activity[], timeZone: string) {
   return items.reduce<Day[]>((days, a) => {
     const label = day.format(new Date(a.at));
     const last = days.at(-1);
-    return last?.label === label
-      ? [...days.slice(0, -1), { label, items: [...last.items, a] }]
-      : [...days, { label, items: [a] }];
+    if (last?.label === label) last.items.push(a);
+    else days.push({ label, items: [a] });
+    return days;
   }, []);
 }
 
