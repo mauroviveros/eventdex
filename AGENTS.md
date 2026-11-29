@@ -132,8 +132,6 @@ formato:
 
 ## Comandos
 
-> Se crean en F0 · Fundaciones (bloques 5 y 6). Hasta entonces no existen.
-
 | Comando | Qué hace |
 |---|---|
 | `pnpm dev` | Servidor de desarrollo (`localhost:3000` con el panel en `/panel`, `expo.localhost:3000`) |
