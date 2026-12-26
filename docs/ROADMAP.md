@@ -13,10 +13,7 @@
   **DB** (tablas, permisos, tests) → **Backend** (capa de datos, acciones,
   validación) → **Diseño** (si la rebanada tiene vista nueva o rediseñada) →
   **Vista** → **Auditoría**.
-- **Diseño** se decide antes del código: `/impeccable shape` arma el brief, después
-  dos o tres alternativas con `/impeccable` sobre la página real y con datos locales,
-  Mauro elige una (o una mezcla) y recién ahí se escribe la vista. La elegida y el
-  porqué quedan anotados en el bloque.
+- **Proceso** de bloques, pantallas y cierre: skill `mviveros:slice`.
 - Cada bloque cierra con un *Listo cuando*: algo concreto que se puede verificar.
 - Ni pantallas con datos inventados ni backend sin una vista que lo use.
 
