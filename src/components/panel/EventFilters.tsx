@@ -3,11 +3,7 @@ import { SearchIcon } from "@/components/pixel/SearchIcon";
 import { Input } from "@/components/ui/shadcn/input";
 
 export type PhaseFilter =
-  | "todos"
-  | "en-curso"
-  | "proximo"
-  | "finalizado"
-  | "borrador";
+  "todos" | "en-curso" | "proximo" | "finalizado" | "borrador";
 
 const LABEL: Record<PhaseFilter, string> = {
   todos: "Todos",

@@ -9,25 +9,8 @@ curso y el documento que decide sobre lo que vas a cambiar (ver
 
 ## Cómo trabajamos
 
-- **Rebanadas verticales.** Cada funcionalidad se hace de punta a punta, con datos
-  reales: DB → Backend → Diseño → Vista → Auditoría. Ni pantallas con datos
-  inventados ni backend sin una vista que lo use.
-- **Diseño antes del código.** Toda vista nueva o rediseñada pasa por un bloque
-  **Diseño**: `/impeccable shape`, dos o tres alternativas con `/impeccable` sobre la
-  página real, y Mauro elige antes de escribir la vista (ver
-  [ROADMAP](./docs/ROADMAP.md#cómo-se-lee)).
-- **Bloques chicos, de a uno.** Se hace un bloque del ROADMAP, se prueba y **se para**
-  hasta que Mauro lo revise. No se adelanta el bloque siguiente "ya que estamos".
-- **Probar antes de seguir.** Cada bloque se verifica en el navegador o con un test
-  antes de darlo por terminado. Si no se pudo probar algo, se dice.
-- **Auditar al cerrar cada branch** con `/ponytail-audit` o `/code-review`, y
-  `/accessibility` si la rebanada tiene vista.
-- **Área nueva, skill primero.** Cuando aparece un área que no cubre ninguna skill
-  instalada (pagos, PDF, e2e…), se busca con `/find-skills` y se propone. **No se
-  instala nada sin OK**, ni skills ni dependencias.
-- **Lo mínimo que resuelve el problema entero.** Antes de agregar una dependencia,
-  una abstracción o una opción, se busca si ya existe en el repo o en la plataforma.
-- **Si algo contradice los documentos, se pregunta.** No se decide en el código.
+El proceso (bloques, paradas, tests, seguridad, diseño de pantallas y cierre de rebanada)
+está en la skill **`mviveros:slice`**: usala para cualquier bloque del ROADMAP.
 
 ## Un bloque está listo cuando
 
@@ -51,7 +34,7 @@ Al cerrar el bloque se marca en el ROADMAP (✅ / ▶ / ⏸).
   gitmoji en shortcode, en inglés.
   Ejemplo: `feat(medallas): :sparkles: add spot claim action`.
 - **El agente commitea y pushea la branch de la rebanada y abre el PR**; nunca toca
-  `main` ni usa `--force`. Al cerrar cada bloque commitea con los archivos exactos
+  `main` ni usa `--force`. Con el OK de Mauro al bloque, commitea con los archivos exactos
   (**nunca `git add .`** ni `-A` sin ruta). Mauro revisa el código en el PR y hace el
   merge:
 
@@ -167,7 +150,7 @@ desde `.claude/skills/`. Se restauran con `npx skills experimental_install`.
 | `supabase-postgres-best-practices` | En cada bloque **DB**: esquema, índices, RLS, funciones |
 | `typescript-advanced-types` | Tipos derivados del esquema y de los resultados de las acciones |
 | `tailwind-css-patterns` | Estilos y layout responsive con tokens |
-| `frontend-design` | Al construir una vista nueva, junto con impeccable |
+| `frontend-design` | Solo para elegir el estilo general (canvas), no vista por vista |
 | `accessibility` | Auditoría de cada rebanada con vista |
 | `seo` | R4 (portada pública) y R9 (landing) |
 | `vitest` | Tests unitarios y de acciones |

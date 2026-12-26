@@ -6,11 +6,7 @@
  */
 
 export type Phase =
-  | "borrador"
-  | "proximo"
-  | "en-curso"
-  | "finalizado"
-  | "sin-fecha";
+  "borrador" | "proximo" | "en-curso" | "finalizado" | "sin-fecha";
 
 type Schedule = { starts_at: string; ends_at: string };
 
